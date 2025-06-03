@@ -1,5 +1,7 @@
 # 💫 About Me:
-Ingeniero en Computación :technologist:, con 10+ años de experiencia,<br>trabajando en empresas como Starken, Izit, Tu Clase, tu país <br>e I-Med :necktie: . Centrado en el desarrollo de aplicaciones Web con <br>stack tecnológico NodeJS :beers:
+💻 Computer Engineer with 10+ years of hands-on experience,
+working at companies like Starken, Izit, Tu Clase, Tu País, and I-Med 👔.
+Focused on building cool web apps using the NodeJS stack 🍻.
 
 
 ## 🌐 Socials:
